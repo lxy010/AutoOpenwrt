@@ -17,7 +17,7 @@ on:
   workflow_dispatch:
 
 env:
-  REPO_URL: https://github.com/fxfall/ZWRT
+  REPO_URL: https://github.com/lxy010/ZWRT
   REPO_BRANCH: next
   FEEDS_CONF: feeds.conf.default
   CONFIG_FILE: zte.config
